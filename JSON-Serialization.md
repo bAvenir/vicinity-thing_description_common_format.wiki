@@ -1,5 +1,3 @@
-## JSON Serialization
----
 The following section defines examples of the service description which can be taken as template.
 
 ### Data aggregator
