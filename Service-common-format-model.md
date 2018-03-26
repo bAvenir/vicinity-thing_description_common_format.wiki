@@ -1,5 +1,3 @@
-## Service common format model
-
 In the specification the following conceptual terms needs to be defined:
 ### Value-added service
 ---
