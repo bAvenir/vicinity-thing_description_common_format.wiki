@@ -1,1 +1,1 @@
-[THe current version of the JSON Schema.](https://github.com/bAvenir/service_common_format/blob/master/schema/0_1/service_common_format.json)
+[The current version of the JSON Schema.](https://github.com/bAvenir/service_common_format/blob/master/schema/0_1/service_common_format.json)
