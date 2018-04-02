@@ -42,14 +42,20 @@ The [Action interaction pattern](https://www.w3.org/TR/wot-thing-description/#ac
 | aid | string | no | The unique name of the action in the single *STD*. |
 | input | object | yes | see [W3C Thing Description typed system](https://www.w3.org/TR/wot-thing-description/#type-system) |
 | output | object | yes | see [W3C Thing Description typed system](https://www.w3.org/TR/wot-thing-description/#type-system) |
-| read_links | array of objects | no | [see Link](https://www.w3.org/TR/wot-thing-description/#link) |
+| write_links | array of objects | no | [see Link](https://www.w3.org/TR/wot-thing-description/#link) |
 
 
 
 #### Event
 The [Event interaction pattern](https://www.w3.org/TR/wot-thing-description/#event) enables a mechanism for events to be notified by a Thing on a certain condition (e.g., the fill level of the water tank reached a given threshold).
 
-> Note: event specification is undergoing.
+| Field name | JSON Construct | Mandatory | Description |
+| --- | --- | --- | ---|
+| monitors | string | yes | One of the [event classes](http://iot.linkeddata.es/def/core/index-en.html) being monitored |
+| eid | string | no | The unique name of the event in the single *SCF*. |
+| output | object | yes | see [W3C Thing Description typed system](https://www.w3.org/TR/wot-thing-description/#type-system) |
+| read_links | array of objects | no | [see Link](https://www.w3.org/TR/wot-thing-description/#link) |
+
 
 ### Requirements
 ---
