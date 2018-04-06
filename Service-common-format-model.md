@@ -56,7 +56,6 @@ The [Event interaction pattern](https://www.w3.org/TR/wot-thing-description/#eve
 | monitors | string | yes | One of the [event classes](http://iot.linkeddata.es/def/core/index-en.html) being monitored |
 | eid | string | no | The unique name of the event in the single *SCF*. |
 | output | object | yes | see [W3C Thing Description typed system](https://www.w3.org/TR/wot-thing-description/#type-system) |
-| read_links | array of objects | no | [see Link](https://www.w3.org/TR/wot-thing-description/#link) |
 
 
 ### Requirements
