@@ -27,6 +27,7 @@ The [Property interaction pattern](https://www.w3.org/TR/wot-thing-description/#
 | --- | --- | --- | ---|
 | monitors | string | yes | One of the [property classes](http://iot.linkeddata.es/def/core/index-en.html) being monitored |
 | pid | string | no | The unique name of the property in the single *STD*. |
+| input | object | yes | see [W3C Thing Description typed system](https://www.w3.org/TR/wot-thing-description/#type-system) |
 | output | object | yes | see [W3C Thing Description typed system](https://www.w3.org/TR/wot-thing-description/#type-system) |
 | read_links | array of objects | no | [see Link](https://www.w3.org/TR/wot-thing-description/#link) |
 | write_links | array of objects | no | [see Link](https://www.w3.org/TR/wot-thing-description/#link) |
