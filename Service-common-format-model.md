@@ -44,7 +44,7 @@ The [Action interaction pattern](https://www.w3.org/TR/wot-thing-description/#ac
 | input | object | yes | see [W3C Thing Description typed system](https://www.w3.org/TR/wot-thing-description/#type-system) |
 | output | object | yes | see [W3C Thing Description typed system](https://www.w3.org/TR/wot-thing-description/#type-system) |
 | read_links | array of objects | no | [see Link](https://www.w3.org/TR/wot-thing-description/#link) |
-| write_links | array of objects | no | [see Link](https://www.w3.org/TR/wot-thing-description/#link) |
+| write_links | array of objects | yes | [see Link](https://www.w3.org/TR/wot-thing-description/#link) |
 
 
 
